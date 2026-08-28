@@ -10,6 +10,13 @@ const PROJECTS = [
     stack: ["HTML","CSS","BootStrap", "Codignetor", "PhP", "Sql"],
     url: "https://payanam.tours/",
   },
+    {
+    name: "Tripon.world",
+    tag: "Travel & Booking",
+    desc: "A travel booking platform for browsing packages and accommodations, with an admin panel to manage listings, inquiries, and bookings end to end.",
+    stack: ["HTML","CSS","BootStrap", "Codignetor", "PhP", "Sql"],
+    url: "https://tripon.world/",
+  },
   {
     name: "Printe",
     tag: "E-Commerce",
